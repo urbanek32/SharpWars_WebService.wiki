@@ -19,10 +19,11 @@
 11. Zainstaluj grunt: `sudo npm -g install grunt-cli`.
 12. Zainstaluj bower: `sudo npm -g install bower`
 13. Uruchom polecenie: `bower install`.
-14. Zbuduj projekt poleceniem: `grunt`.
-15. Jesli się nic nie wysypało to powinieneś być szczęśliwy, w przeciwnym wypadku walcz próbując naprawić.
-16. Użyj `grunt serve`, aby widzieć wyniki swojej pracy w przeglądarce.
-17. Użyj `grunt serve:dist`, aby sprawdzić jak wygląda wersja skompilowana projektu.
+14. Uruchom polecenie: `npm install grunt`.
+15. Zbuduj projekt poleceniem: `grunt`.
+16. Jesli się nic nie wysypało to powinieneś być szczęśliwy, w przeciwnym wypadku walcz próbując naprawić.
+17. Użyj `grunt serve`, aby widzieć wyniki swojej pracy w przeglądarce.
+18. Użyj `grunt serve:dist`, aby sprawdzić jak wygląda wersja skompilowana projektu.
 
 ### IDE
 Zarejestruj się na stronie https://www.jetbrains.com/webstorm/ używając adresu email w domenie PG. Uzyskaj dostęp do WebStorma (roczna).
