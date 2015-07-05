@@ -16,7 +16,13 @@
 8. Dodaj link symboliczny: `sudo ln -s /usr/bin/nodejs /usr/sbin/node`
 9. Pobierz repozytorium do katalogu projektu: `git clone https://github.com/urbanek32/SharpWars_WebService.git`
 10. Wejdź do katalogu, w którym znajduje się repozytorium, następnie uruchom `npm install`. Polecenie to zainstaluje zależności nodejs lokalnie w katalogu projektu.
-11. Jesli się nic nie wysypało to powinieneś być szczęśliwy, w przeciwnym wypadku walcz próbując naprawić.
+11. Zainstaluj grunt: `sudo npm -g install grunt-cli`.
+12. Zainstaluj bower: `sudo npm -g install bower`
+13. Uruchom polecenie: `bower install`.
+14. Zbuduj projekt poleceniem: `grunt`.
+15. Jesli się nic nie wysypało to powinieneś być szczęśliwy, w przeciwnym wypadku walcz próbując naprawić.
+16. Użyj `grunt serve`, aby widzieć wyniki swojej pracy w przeglądarce.
+17. Użyj `grunt serve:dist`, aby sprawdzić jak wygląda wersja skompilowana projektu.
 
 ### IDE
 Zarejestruj się na stronie https://www.jetbrains.com/webstorm/ używając adresu email w domenie PG. Uzyskaj dostęp do WebStorma (roczna).
