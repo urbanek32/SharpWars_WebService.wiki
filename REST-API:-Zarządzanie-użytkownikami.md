@@ -1,7 +1,8 @@
 ### Dodawanie uzytkowników
 `/api/users/add`
 
-`body: {
+```json
+body: {
 
    "username": "jakieś_username",
 
@@ -13,4 +14,12 @@
 
    "email": "email"
 
-}`
+}
+
+
+Pola:
+"username": string,
+"password": string,
+"name": string,
+"surname": string,
+"email": string
