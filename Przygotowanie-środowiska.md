@@ -24,6 +24,10 @@
 16. Jesli się nic nie wysypało to powinieneś być szczęśliwy, w przeciwnym wypadku walcz próbując naprawić.
 17. Użyj `grunt serve`, aby widzieć wyniki swojej pracy w przeglądarce.
 18. Użyj `grunt serve:dist`, aby sprawdzić jak wygląda wersja skompilowana projektu.
+19. Zainstaluj Mongo-server: `sudo apt-get install mongodb-server`.
+20. Zainstaluj konsolowego klienta mongo: `sudo apt-get install mongodb-clients`.
+21. Uruchom usługę bazy danych: `mongod`.
+22. Wykonaj polecenie `mongo`, jeśli nie ma błędów tzn. że baza działa. Wykonaj `exit`.
 
 ### IDE
 Zarejestruj się na stronie https://www.jetbrains.com/webstorm/ używając adresu email w domenie PG. Uzyskaj dostęp do WebStorma (roczna).
