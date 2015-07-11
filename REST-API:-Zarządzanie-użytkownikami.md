@@ -23,8 +23,8 @@ Pola:
 "name": string,
 "surname": string,
 "email": string
-
-
+```
+*****************************************************************************************
 
 ### Potwierdzenie adresu email (aktywacja konta)
 `/api/users/{username}/activate/{password_hash}`
