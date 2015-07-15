@@ -28,3 +28,24 @@ Pola:
 
 ### Potwierdzenie adresu email (aktywacja konta)
 `/api/users/{username}/activate/{password_hash}`
+
+
+
+### Logowanie do konta
+`/api/users/login`
+
+```json
+body: {
+
+   "username": "jakieś_username",
+
+   "password": "jakiś_pass"
+
+}
+
+
+Pola:
+"username": string,
+"password": string
+```
+*****************************************************************************************
