@@ -1,9 +1,10 @@
+
 Błąd:
 
-`        <div class="alert alert-danger" role="alert">`
+        `<div class="alert alert-danger" role="alert">`
           `<span class="glyphicon glyphicon-exclamation-sign"></span>`
-          `<span class="sr-only">Error:</span>`
-          `Enter a valid email address`
+          `<span class="sr-only">Information:</span>`
+          `Some info`
         `</div>`
 
 Informacja:
