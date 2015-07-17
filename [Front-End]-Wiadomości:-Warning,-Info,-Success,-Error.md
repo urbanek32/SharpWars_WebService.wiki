@@ -25,7 +25,7 @@ Warning:
 
 Z sukcesem:
 
-`        <div class="alert alert-success" role="alert">`
+        `<div class="alert alert-success" role="alert">`
           `<span class="glyphicon glyphicon-ok"></span>`
           `<span class="sr-only">Success:</span>`
           `Zdałeś inżyniera!`
