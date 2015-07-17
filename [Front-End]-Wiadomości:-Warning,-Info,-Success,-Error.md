@@ -3,8 +3,8 @@ Błąd:
 
         `<div class="alert alert-danger" role="alert">`
           `<span class="glyphicon glyphicon-exclamation-sign"></span>`
-          `<span class="sr-only">Information:</span>`
-          `Some info`
+          `<span class="sr-only">Error:</span>`
+          `Error Message`
         `</div>`
 
 Informacja:
