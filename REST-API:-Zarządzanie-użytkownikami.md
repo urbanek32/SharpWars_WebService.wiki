@@ -1,5 +1,5 @@
 ### Dodawanie uzytkowników
-`/api/users/add`
+POST `/api/users/add`
 
 ```json
 body: {
@@ -27,12 +27,12 @@ Pola:
 *****************************************************************************************
 
 ### Potwierdzenie adresu email (aktywacja konta)
-`/api/users/{username}/activate/{password_hash}`
+GET `/api/users/{username}/activate/{password_hash}`
 
 
 
 ### Logowanie do konta
-`/api/users/login`
+POST `/api/users/login`
 
 ```json
 body: {
