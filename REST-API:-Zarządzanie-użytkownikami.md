@@ -49,3 +49,37 @@ Pola:
 "password": string
 ```
 *****************************************************************************************
+
+### Link do resetowania hasła
+POST `/api/users/forgot_password`
+
+```json
+body: {
+
+   "email": "email_usera"
+
+}
+
+
+Pola:
+"email": string
+```
+*****************************************************************************************
+
+### Resetowanie hasła
+POST `/api/users/reset_password/{email}/{password_hash}`
+
+```json
+body: {
+
+   "newpassword": "nowe_haslo"
+
+}
+
+
+Pola:
+"newpassword": string,
+"email": string,
+"password_hash": string
+```
+*****************************************************************************************
