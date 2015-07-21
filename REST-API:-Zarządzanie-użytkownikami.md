@@ -1,4 +1,4 @@
-### Dodawanie uzytkowników
+### Dodawanie użytkowników
 POST `/api/users/add`
 
 ```json
@@ -29,7 +29,7 @@ Pola:
 ### Potwierdzenie adresu email (aktywacja konta)
 GET `/api/users/{username}/activate/{password_hash}`
 
-
+*****************************************************************************************
 
 ### Logowanie do konta
 POST `/api/users/login`
