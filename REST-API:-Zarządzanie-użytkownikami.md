@@ -90,9 +90,9 @@ POST `/auth/api/users/change_password`
 ```json
 body: {
 
-   "email": "email"
+   "email": "email",
 
-   "newPassword": "nowe_haslo"
+   "newPassword": "nowe_haslo",
 
    "oldPassword": "stare_haslo"
 
