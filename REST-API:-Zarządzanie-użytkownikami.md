@@ -83,3 +83,25 @@ Pola:
 "password_hash": string
 ```
 *****************************************************************************************
+
+### Zmiana hasła z wykorzystaniem starego hasła
+POST `/auth/api/users/change_password`
+
+```json
+body: {
+
+   "email": "email"
+
+   "newPassword": "nowe_haslo"
+
+   "oldPassword": "stare_haslo"
+
+}
+
+
+Pola:
+"newPassword": string,
+"email": string,
+"oldPassword": string
+```
+*****************************************************************************************
