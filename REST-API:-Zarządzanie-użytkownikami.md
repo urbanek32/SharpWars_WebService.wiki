@@ -86,7 +86,7 @@ Pola:
 
 ### Zmiana hasła z wykorzystaniem starego hasła
 POST `/auth/api/users/change_password`
-
++ autoryzacja tokenem
 ```json
 body: {
 
