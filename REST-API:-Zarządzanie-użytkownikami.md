@@ -114,3 +114,23 @@ Pola:
 "username": string
 ```
 *****************************************************************************************
+### Aktualizacja informacji o użytkowniku
+PUT `/auth/api/users/:username/informations`
+ + autoryzacja tokenem
+
+```json
+body: {
+
+  "location": "miejscowość",
+  "email": "adres email",
+  "hobby": "hobby"
+
+}
+
+
+Pola:
+"location": string,
+"email": string,
+"hobby": string
+```
+*****************************************************************************************
