@@ -105,3 +105,12 @@ Pola:
 "oldPassword": string
 ```
 *****************************************************************************************
+### Pobieranie informacji o użytkowniku
+GET `/auth/api/users/:username/informations`
+ + autoryzacja tokenem
+
+```json
+Pola:
+"username": string
+```
+*****************************************************************************************
