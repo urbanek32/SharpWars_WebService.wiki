@@ -19,7 +19,6 @@ Pola:
 "countOfMembers": integer,
 "name": string,
 "encrypted": boolean,
-"surname": string,
 "password": string/null
 ```
 *****************************************************************************************
