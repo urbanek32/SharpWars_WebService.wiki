@@ -1,5 +1,6 @@
 ### Dodawanie użytkowników
 POST `/auth/api/users/:username/lobby/add`
++ autoryzacja tokenem
 
 ```json
 body: {
