@@ -34,7 +34,7 @@ Pola:
 ```
 *****************************************************************************************
 ### Dołączanie do lobby
-POST `/auth/api/users/:username/lobby/join/:lobby`
+PUT `/auth/api/users/:username/lobby/join/:lobby`
 + autoryzacja tokenem
 
 ```json
