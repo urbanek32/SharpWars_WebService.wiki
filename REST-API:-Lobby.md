@@ -33,3 +33,20 @@ Pola:
 "username": string
 ```
 *****************************************************************************************
+### Dołączanie do lobby
+POST `/auth/api/users/:username/lobby/join/:lobby`
++ autoryzacja tokenem
+
+```json
+body: {
+
+   "password": "hasło / null"
+
+}
+
+
+Pola:
+"lobby": string,
+"password": string/null (opcjonalne)
+```
+*****************************************************************************************
