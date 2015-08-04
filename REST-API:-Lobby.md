@@ -1,4 +1,4 @@
-### Dodawanie użytkowników
+### Dodawanie nowego lobby
 POST `/auth/api/users/:username/lobby/add`
 + autoryzacja tokenem
 
@@ -21,5 +21,15 @@ Pola:
 "name": string,
 "encrypted": boolean,
 "password": string/null
+```
+*****************************************************************************************
+
+### Pobieranie listy lobby
+GET `/auth/api/users/:username/lobby/list`
++ autoryzacja tokenem
+
+```json
+Pola:
+"username": string
 ```
 *****************************************************************************************
