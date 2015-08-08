@@ -61,3 +61,13 @@ Pola:
 "username": string
 ```
 *****************************************************************************************
+### Zmiana statusu gracza w lobby
+PUT `/auth/api/users/:username/lobby/:lobby/status`
++ autoryzacja tokenem
+
+```json
+Pola:
+"lobby": string,
+"username": string
+```
+*****************************************************************************************
