@@ -47,6 +47,17 @@ body: {
 
 Pola:
 "lobby": string,
+"username": string,
 "password": string/null (opcjonalne)
+```
+*****************************************************************************************
+### Startowanie lobby
+PUT `/auth/api/users/:username/lobby/start/:lobby`
++ autoryzacja tokenem (może tylko master danego lobby)
+
+```json
+Pola:
+"lobby": string,
+"username": string
 ```
 *****************************************************************************************
