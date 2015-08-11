@@ -61,6 +61,16 @@ Pola:
 "username": string
 ```
 *****************************************************************************************
+### Stopowanie lobby
+PUT `/auth/api/users/:username/lobby/stop/:lobby`
++ autoryzacja tokenem (może tylko master danego lobby)
+
+```json
+Pola:
+"lobby": string,
+"username": string
+```
+*****************************************************************************************
 ### Zmiana statusu gracza w lobby
 PUT `/auth/api/users/:username/lobby/:lobby/status`
 + autoryzacja tokenem
