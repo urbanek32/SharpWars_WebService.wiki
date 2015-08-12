@@ -106,7 +106,7 @@ Pola:
 ```
 *****************************************************************************************
 ### Pobieranie informacji o użytkowniku
-GET `/auth/api/users/:username/informations`
+GET `/auth/api/users/:username/profile`
  + autoryzacja tokenem
 
 ```json
@@ -115,7 +115,7 @@ Pola:
 ```
 *****************************************************************************************
 ### Aktualizacja informacji o użytkowniku
-PUT `/auth/api/users/:username/informations`
+PUT `/auth/api/users/:username/profile`
  + autoryzacja tokenem
 
 ```json
