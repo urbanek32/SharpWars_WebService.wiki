@@ -55,3 +55,13 @@ Pola:
 "scriptName": string
 ```
 *****************************************************************************************
+### Pobieranie informacji o pojedynczym skrypcie
+GET `/auth/api/users/:username/scripts/:scriptName`
++ autoryzacja tokenem
+
+```json
+Pola:
+"username": string
+"scriptName": string
+```
+*****************************************************************************************
