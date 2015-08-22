@@ -15,10 +15,10 @@ body: {
 
 
 Pola:
-"countOfMembers": integer,
 "name": string,
 "description": string,
-"code": string
+"code": string,
+"username": string
 ```
 *****************************************************************************************
 
@@ -29,5 +29,29 @@ GET `/auth/api/users/:username/scripts/list`
 ```json
 Pola:
 "username": string
+```
+*****************************************************************************************
+### Edycja istniejącego skryptu
+PUT `/auth/api/users/:username/scripts/update/:scriptName`
++ autoryzacja tokenem
+
+```json
+body: {
+
+   "name": "nazwa",
+
+   "description": "opis",
+
+   "code": "kod skryptu"
+
+}
+
+
+Pola:
+"name": string,
+"description": string,
+"code": string,
+"username": string,
+"scriptName": string
 ```
 *****************************************************************************************
