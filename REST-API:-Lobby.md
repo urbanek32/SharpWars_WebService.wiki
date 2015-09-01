@@ -23,7 +23,6 @@ Pola:
 "password": string/null
 ```
 *****************************************************************************************
-
 ### Pobieranie listy lobby
 GET `/auth/api/users/:username/lobby/list`
 + autoryzacja tokenem
@@ -89,6 +88,15 @@ PUT `/auth/api/users/:username/lobby/:lobby/status`
 ```json
 Pola:
 "lobby": string,
+"username": string
+```
+*****************************************************************************************
+### Pobieranie lobby do którego zapisany jest user
+GET `/auth/api/users/:username/lobby/active`
++ autoryzacja tokenem
+
+```json
+Pola:
 "username": string
 ```
 *****************************************************************************************
