@@ -50,9 +50,18 @@ Pola:
 "password": string/null (opcjonalne)
 ```
 *****************************************************************************************
-*****************************************************************************************
 ### Opuszczanie lobby
 PUT `/auth/api/users/:username/lobby/leave/:lobby`
++ autoryzacja tokenem
+
+```json
+Pola:
+"lobby": string,
+"username": string
+```
+*****************************************************************************************
+### Usuwanie lobby
+DELETE `/auth/api/users/:username/lobby/delete/:lobby`
 + autoryzacja tokenem
 
 ```json
