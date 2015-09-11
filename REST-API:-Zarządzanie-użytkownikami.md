@@ -27,7 +27,7 @@ Pola:
 *****************************************************************************************
 
 ### Potwierdzenie adresu email (aktywacja konta)
-GET `/api/users/{username}/activate/{password_hash}`
+GET `/api/users/{username}/activate/{token}`
 
 *****************************************************************************************
 
@@ -67,7 +67,7 @@ Pola:
 *****************************************************************************************
 
 ### Resetowanie hasła
-POST `/api/users/reset_password/{email}/{password_hash}`
+POST `/api/users/reset_password/{username}/{token}`
 
 ```json
 body: {
@@ -79,8 +79,8 @@ body: {
 
 Pola:
 "newpassword": string,
-"email": string,
-"password_hash": string
+"username": string,
+"token": string
 ```
 *****************************************************************************************
 
