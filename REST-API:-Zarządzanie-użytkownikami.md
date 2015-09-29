@@ -23,6 +23,14 @@ Pola:
 "name": string,
 "surname": string,
 "email": string
+
+
+Przykładowy response:
+{
+  "status": 201,
+  "group": "Users",
+  "ID": "Created"
+}
 ```
 *****************************************************************************************
 
