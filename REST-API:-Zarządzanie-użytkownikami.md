@@ -55,6 +55,11 @@ body: {
 Pola:
 "username": string,
 "password": string
+
+Przykładowy response:
+{
+  "token": "eyJ0eXA....gqUrxTJXWDU1-U"
+}
 ```
 *****************************************************************************************
 
@@ -71,6 +76,13 @@ body: {
 
 Pola:
 "email": string
+
+Przykładowy response:
+{
+  "status": 200,
+  "group": "Users",
+  "ID": "ResetPasswordTokenSent"
+}
 ```
 *****************************************************************************************
 
@@ -111,6 +123,13 @@ Pola:
 "newPassword": string,
 "email": string,
 "oldPassword": string
+
+Przykładowy response:
+{
+   "status":200,
+   "group":"Users",
+   "ID":"PasswordChanged"
+}
 ```
 *****************************************************************************************
 ### Pobieranie informacji o użytkowniku
@@ -120,6 +139,17 @@ GET `/auth/api/users/:username/profile`
 ```json
 Pola:
 "username": string
+
+Przykładowy response:
+{
+   "created":1441741983798,
+   "email":"jo.and@haha.com",
+   "hobby":"",
+   "location":"Place",
+   "name":"Andre",
+   "surname":"Bleeeee",
+   "username":"endriusowy"
+}
 ```
 *****************************************************************************************
 ### Aktualizacja informacji o użytkowniku
@@ -140,5 +170,12 @@ Pola:
 "location": string,
 "email": string,
 "hobby": string
+
+Przykładowy response:
+{
+   "status":204,
+   "group":"Users",
+   "ID":"Updated"
+}
 ```
 *****************************************************************************************
