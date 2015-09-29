@@ -32,7 +32,7 @@ Pola:
 ```
 *****************************************************************************************
 ### Edycja istniejącego skryptu
-PUT `/auth/api/users/:username/scripts/update/:scriptName`
+POST `/auth/api/users/:username/scripts/update/:scriptName`
 + autoryzacja tokenem
 
 ```json
