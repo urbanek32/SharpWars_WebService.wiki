@@ -33,7 +33,7 @@ Pola:
 ```
 *****************************************************************************************
 ### Dołączanie do lobby
-PUT `/auth/api/users/:username/lobby/join/:lobby`
+POST `/auth/api/users/:username/lobby/join/:lobby`
 + autoryzacja tokenem
 
 ```json
@@ -51,7 +51,7 @@ Pola:
 ```
 *****************************************************************************************
 ### Opuszczanie lobby
-PUT `/auth/api/users/:username/lobby/leave/:lobby`
+POST `/auth/api/users/:username/lobby/leave/:lobby`
 + autoryzacja tokenem
 
 ```json
@@ -71,7 +71,7 @@ Pola:
 ```
 *****************************************************************************************
 ### Startowanie lobby
-PUT `/auth/api/users/:username/lobby/start/:lobby`
+POST `/auth/api/users/:username/lobby/start/:lobby`
 + autoryzacja tokenem (może tylko master danego lobby)
 
 ```json
@@ -81,7 +81,7 @@ Pola:
 ```
 *****************************************************************************************
 ### Stopowanie lobby
-PUT `/auth/api/users/:username/lobby/stop/:lobby`
+POST `/auth/api/users/:username/lobby/stop/:lobby`
 + autoryzacja tokenem (może tylko master danego lobby)
 
 ```json
@@ -91,7 +91,7 @@ Pola:
 ```
 *****************************************************************************************
 ### Zmiana statusu gracza w lobby
-PUT `/auth/api/users/:username/lobby/:lobby/status`
+POST `/auth/api/users/:username/lobby/:lobby/status`
 + autoryzacja tokenem
 
 ```json
