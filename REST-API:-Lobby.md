@@ -39,40 +39,26 @@ Pola:
 "username": string
 
 Przykładowy response:
-[  
-   {  
-      "countOfMembers":2,
-      "encrypted":true,
-      "master":"test",
-      "name":"A",
-      "players":[  
-         {  
-            "username":"test",
-            "state":"waiting",
-            "remoteAddress":"::ffff:127.0.0.1"
-         }
-      ],
-      "state":"waiting"
-   },
-   {  
-      "countOfMembers":2,
-      "encrypted":false,
-      "master":"test_01",
-      "name":"Gra_Test_01",
-      "players":[  
-         {  
-            "username":"test_01",
-            "state":"waiting",
-            "remoteAddress":"::ffff:127.0.0.1"
-         },
-         {  
-            "username":"endrius",
-            "state":"waiting",
-            "remoteAddress":"::ffff:127.0.0.1"
-         }
-      ],
-      "state":"waiting"
-   }
+[
+    {
+        "countOfMembers": 2,
+        "encrypted": false,
+        "master": "endrius",
+        "name": "gra_and_01",
+        "players": [
+            {
+                "username": "endrius",
+                "state": "waiting",
+                "publicIP": "83.11.136.1"
+            },
+            {
+                "username": "opicaxett-5777@yopmail.com",
+                "state": "waiting",
+                "publicIP": "83.11.136.2"
+            }
+        ],
+        "state": "waiting"
+    }
 ]
 ```
 *****************************************************************************************
