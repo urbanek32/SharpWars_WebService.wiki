@@ -13,10 +13,10 @@ Pola:
 "gameTime": integer
 
 Przykładowy response:
-{  
-   "status":201,
-   "group":"Game",
-   "ID":"PlayerFinished"
+{
+  "status": 201,
+  "group": "Scores",
+  "ID": "Added"
 }
 ```
 *****************************************************************************************
