@@ -20,3 +20,21 @@ Przykładowy response:
 }
 ```
 *****************************************************************************************
+### Pobieranie wyników gry dla danego gracza
+GET `/auth/api/users/:username/game/scores`
++ autoryzacja tokenem
+
+```json
+Pola:
+username: string
+
+Przykładowy response:
+{
+  "lastGameScore": 170,
+  "lastGameTime": 23,
+  "summaryGameScore": 350,
+  "summaryGameTime": 48,
+  "username": "endrius"
+}
+```
+*****************************************************************************************
