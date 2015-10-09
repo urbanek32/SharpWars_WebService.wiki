@@ -80,7 +80,7 @@ Przykładowy response:
     "lastGameTime": 3789,
     "summaryGameScore": 2567,
     "summaryGameTime": 13456,
-    "username": "testowy_02"
+    "username": "testowy_02",
     "losts": 12,
     "victories": 200
   }
