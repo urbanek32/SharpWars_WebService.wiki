@@ -40,16 +40,35 @@ Pola:
 Przykładowy response:
 [  
    {  
-      "name":"PanzerVor",
-      "description":"Ale Beliar nie znosił widoku światła i niszczył wszystko, co Innos stworzył. Ujrzał wtedy Adanos, że w ten sposób nic nie może istnieć na świecie - ani jasność, ani mrok. Stanął więc między swymi braćmi i próbował pojednać ich między sobą… jednakże bez skutku.",
-      "code":"v = Vector3(0, 0, -10)\nwhile v.x > -100 do\n    PanzerVor(v)\n    v.x = v.x - 10\nend",
-      "_id":"55f851c9765ad21354aeccce"
+      "_id":"562509d24b26134d0fe5d49b",
+      "code":"a: {a:5, b:6}",
+      "codeRevisions":[  
+         {  
+            "dateTime":1445267922118,
+            "codeLength":8,
+            "code":"a: {a:5}"
+         },
+         {  
+            "dateTime":1445268108293,
+            "codeLength":13,
+            "code":"a: {a:5, b:6}"
+         }
+      ],
+      "description":"testowy",
+      "name":"pierwszy"
    },
    {  
-      "name":"nowy",
-      "description":"jak",
-      "code":"co",
-      "_id":"560ad230d17ad4180c8be5d0"
+      "name":"drugi",
+      "description":"No bo tak",
+      "code":"haha = 0",
+      "codeRevisions":[  
+         {  
+            "dateTime":1445268279549,
+            "codeLength":8,
+            "code":"haha = 0"
+         }
+      ],
+      "_id":"56250b37c61871b20f8fabf2"
    }
 ]
 ```
@@ -96,10 +115,22 @@ Pola:
 
 Przykładowy response:
 {  
-   "name":"PanzerVor",
-   "description":"Ale Beliar nie znosił widoku światła i niszczył wszystko, co Innos stworzył. Ujrzał wtedy Adanos, że w ten sposób nic nie może istnieć na świecie - ani jasność, ani mrok. Stanął więc między swymi braćmi i próbował pojednać ich między sobą… jednakże bez skutku.",
-   "code":"v = Vector3(0, 0, -10)\nwhile v.x > -100 do\n    PanzerVor(v)\n    v.x = v.x - 10\nend",
-   "_id":"55f851c9765ad21354aeccce"
+   "_id":"562509d24b26134d0fe5d49b",
+   "code":"a: {a:5, b:6}",
+   "codeRevisions":[  
+      {  
+         "dateTime":1445267922118,
+         "codeLength":8,
+         "code":"a: {a:5}"
+      },
+      {  
+         "dateTime":1445268108293,
+         "codeLength":13,
+         "code":"a: {a:5, b:6}"
+      }
+   ],
+   "description":"testowy",
+   "name":"pierwszy"
 }
 ```
 *****************************************************************************************
