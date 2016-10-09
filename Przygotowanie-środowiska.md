@@ -19,7 +19,7 @@
 11. Zainstaluj grunt: `sudo npm -g install grunt-cli`.
 12. Zainstaluj bower: `sudo npm -g install bower`
 13. Uruchom polecenie: `bower install`.
-14. Uruchom polecenie: `npm install grunt`.
+14. Uruchom polecenie: `npm install grunt@0.4.4`.
 15. Zbuduj projekt poleceniem: `grunt`.
 16. Jesli się nic nie wysypało to powinieneś być szczęśliwy, w przeciwnym wypadku walcz próbując naprawić.
 17. Użyj `grunt serve`, aby widzieć wyniki swojej pracy w przeglądarce.
